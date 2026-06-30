@@ -1,0 +1,22 @@
+# === Python 缓存 ===
+__pycache__/
+*.pyc
+
+# === 开发/临时脚本(不发布) ===
+find_elem_ref.py
+build_entry.py
+
+# === PyInstaller 打包中间产物 ===
+build/
+dist/
+*.spec
+
+# === 业务/测试数据(含真实客服流程、店铺信息，不公开) ===
+聚水潭旧版/
+聚水潭新版/
+聚水潭新旧版迁移/
+转换结果/
+test/
+
+# === 压缩包 ===
+*.rar
